@@ -1,0 +1,83 @@
+body {
+    text-align: center;
+    font-family: "Orbitron", sans-serif;
+    background: linear-gradient(#a2d2ff, pink );
+    color: #ffffff;
+}
+
+#image {
+    width: 150px;
+    border-radius: 50%;
+    border: 5px solid #EFB0C9;
+    
+
+}
+
+h1, h2, h3 {
+    text-shadow: 0px 0px 3px black;
+}
+
+#year {
+    background: #efb0c9;
+    padding: 5px 10px;
+    border-radius: 4px;
+    margin: 5px 0px 10px 0px;
+}
+
+#date {
+    background: #efb0c9;
+    margin: 0;
+    padding: 5px  10px;
+    border-radius: 4px;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+#gift-img-cheers:hover {
+    height: 200px;
+}
+}
+.gift-img {
+    width: 400px;
+    height: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url(image/gift.webp);
+    background-size: cover;
+    margin: 0px auto;
+    
+}
+.gift-section {
+    margin-top: 10px;
+}
+.gift-title {
+    margin-bottom: 8px;
+}
+#gift-img-happy:hover {
+    background-image: url(image/happygif2.gif);
+}
+#gift-img-hot:hover {
+    background-image: url(image/happygift3.webp);
+}
+#gift-img-self:hover {
+    background-image: url(image/genious.gif);
+    background-size: cover;
+}
+#gift-img-badass:hover {
+    background-image: url(image/badass.gif);
+}
+#gift-img-cheers {
+    height: 200px;
+}
+#gift-img-cheers:hover {
+    background-image: url(image/cheers.webp);
+}
+#link {
+    color: white;
+}
+#take {
+    width: 400px;
+    margin: 40px auto 20px ;
+}
